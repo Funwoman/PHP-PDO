@@ -5,8 +5,8 @@ $errorMessage = '';
 // Connexion à la base de données
 $hostname = 'localhost';
 $dbname = 'restaurant';
-$username = 'admin';
-$password = 'Afpa1234'; // Remplacez par le mot de passe correct
+$username = 'dev';
+$password = 'plouf'; // Remplacez par le mot de passe correct
 
 try {
     $dbh = new PDO("mysql:host=$hostname;dbname=$dbname;charset=utf8", $username, $password, [

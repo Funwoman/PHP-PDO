@@ -36,8 +36,8 @@
                 // Paramètres de connexion à la base de données
                 $hostname = 'localhost';
                 $dbname = 'restaurant';
-                $username = 'admin';  // Remplacez par votre nom d'utilisateur de la base de données
-                $password = 'Afpa1234';  // Remplacez par votre mot de passe de la base de données
+                $username = 'dev';  // Remplacez par votre nom d'utilisateur de la base de données
+                $password = 'plouf';  // Remplacez par votre mot de passe de la base de données
 
                 try {
                     // Établissement de la connexion avec la base de données via PDO
